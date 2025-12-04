@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Documents\\Internship-Payroll-System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEBEEA64-3A7C-4F74-99C0-A0FF471C115D}|PAYROLL SYSTEM OJT\\PAYROLL SYSTEM OJT.csproj|c:\\users\\dell\\documents\\internship-payroll-system\\payroll system ojt\\pages\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BEBEEA64-3A7C-4F74-99C0-A0FF471C115D}|PAYROLL SYSTEM OJT\\PAYROLL SYSTEM OJT.csproj|solutionrelative:payroll system ojt\\pages\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEBEEA64-3A7C-4F74-99C0-A0FF471C115D}|PAYROLL SYSTEM OJT\\PAYROLL SYSTEM OJT.csproj|c:\\users\\dell\\documents\\internship-payroll-system\\payroll system ojt\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{BEBEEA64-3A7C-4F74-99C0-A0FF471C115D}|PAYROLL SYSTEM OJT\\PAYROLL SYSTEM OJT.csproj|solutionrelative:payroll system ojt\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\DELL\\Documents\\Internship-Payroll-System\\PAYROLL SYSTEM OJT\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "PAYROLL SYSTEM OJT\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\DELL\\Documents\\Internship-Payroll-System\\PAYROLL SYSTEM OJT\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "PAYROLL SYSTEM OJT\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAALYAAAAAAAAAAAAAAL0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-04T07:13:39.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Documents\\Internship-Payroll-System\\PAYROLL SYSTEM OJT\\Pages\\Admin\\dashboard.cshtml",
+              "RelativeDocumentMoniker": "PAYROLL SYSTEM OJT\\Pages\\Admin\\dashboard.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Documents\\Internship-Payroll-System\\PAYROLL SYSTEM OJT\\Pages\\Admin\\dashboard.cshtml",
+              "RelativeToolTip": "PAYROLL SYSTEM OJT\\Pages\\Admin\\dashboard.cshtml",
+              "ViewState": "AgIAANoAAAAAAAAAAAAuwPMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T07:13:31.462Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

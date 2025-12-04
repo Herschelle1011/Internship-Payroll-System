@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PAYROLL SYSTEM OJT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53fe7a8a97f51ac9fb0f5d2fb5eb6548c6a7782e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+92a154fa2c606b60e87a4cb57a32d4ce45212fde")]
 [assembly: System.Reflection.AssemblyProductAttribute("PAYROLL SYSTEM OJT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PAYROLL SYSTEM OJT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

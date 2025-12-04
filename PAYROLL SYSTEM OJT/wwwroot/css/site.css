@@ -185,18 +185,17 @@ position: absolute;
 
 .wrapper {
     display: flex;
-    gap: 10px !important;
-    width: 100%;
-    display: flex;
-    margin-top: 35px !important;
     flex-wrap: wrap;
-    justify-content: space-around;
+    justify-content: left; 
+    gap: 50px 90px;
+    width: 100%;
+    margin-top: 35px;
 }
 
 .card-btn {
     margin-bottom: 10px;
-    width: 120px !important;
-    height: 120px;
+    width: 150px !important;
+    height: 150px !important;
     background: rgba(255, 255, 255, 0.05);
     border-radius: 20px;
     border: 1px solid rgba(255, 255, 255, 0.18);
@@ -226,10 +225,22 @@ position: absolute;
 .icon {
     position: absolute;
     bottom: -30px;
-    right: -5px;
-    font-size: 70px; 
+    right: -4px;
+    font-size: 85px; 
     opacity: 0.9;
 }
+
+
+
+.activity, .reports, .setup {
+    text-align: left !important;
+    font-size: 32px;
+    font-weight: 600;
+    margin: 20px 0 20px 10px;
+    width: 100%;
+}
+
+
 
 
 
